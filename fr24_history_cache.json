@@ -6381,14 +6381,6 @@
     "match_exacto": true,
     "source": "api"
   },
-  "CM|836|2026-11-29": {
-    "tipo": "B738",
-    "matricula": "HP-1845CMP",
-    "modelo": "Boeing 737-8V3",
-    "hex": "0c20b5",
-    "match_exacto": true,
-    "source": "api"
-  },
   "CM|899|2026-11-28": {
     "tipo": "B738",
     "matricula": "HP-1728CMP",
@@ -6453,14 +6445,6 @@
     "match_exacto": true,
     "source": "api"
   },
-  "CM|897|2026-11-29": {
-    "tipo": "B738",
-    "matricula": "HP-1728CMP",
-    "modelo": "Boeing 737-86N",
-    "hex": "0c206a",
-    "match_exacto": true,
-    "source": "api"
-  },
   "LA|8171|2026-11-28": {
     "tipo": "A21N",
     "matricula": "PS-LBP",
@@ -6501,6 +6485,30 @@
     "match_exacto": true,
     "source": "api"
   },
+  "CM|836|2026-11-29": {
+    "tipo": "B738",
+    "matricula": "HP-1845CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c20b5",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|836|2026-11-30": {
+    "tipo": "B738",
+    "matricula": "HP-1825CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c2081",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|897|2026-11-29": {
+    "tipo": "B738",
+    "matricula": "HP-1728CMP",
+    "modelo": "Boeing 737-86N",
+    "hex": "0c206a",
+    "match_exacto": true,
+    "source": "api"
+  },
   "AR|1708|2026-11-29": {
     "tipo": "E190",
     "matricula": "LV-CEU",
@@ -6509,11 +6517,35 @@
     "match_exacto": true,
     "source": "api"
   },
+  "AR|1708|2026-11-30": {
+    "tipo": "E190",
+    "matricula": "LV-CPK",
+    "modelo": "Embraer E190AR",
+    "hex": "e0340b",
+    "match_exacto": true,
+    "source": "api"
+  },
   "AR|1709|2026-11-29": {
     "tipo": "E190",
     "matricula": "LV-CEU",
     "modelo": "Embraer E190AR",
     "hex": "e03155",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1709|2026-11-30": {
+    "tipo": "E190",
+    "matricula": "LV-CPK",
+    "modelo": "Embraer E190AR",
+    "hex": "e0340b",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "DM|6673|2026-11-30": {
+    "tipo": "B38M",
+    "matricula": "HI1140",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "0c43b7",
     "match_exacto": true,
     "source": "api"
   }
