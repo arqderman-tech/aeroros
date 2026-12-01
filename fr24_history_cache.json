@@ -6517,19 +6517,35 @@
     "match_exacto": true,
     "source": "api"
   },
-  "AR|1708|2026-11-30": {
-    "tipo": "E190",
-    "matricula": "LV-CPK",
-    "modelo": "Embraer E190AR",
-    "hex": "e0340b",
-    "match_exacto": true,
-    "source": "api"
-  },
   "AR|1709|2026-11-29": {
     "tipo": "E190",
     "matricula": "LV-CEU",
     "modelo": "Embraer E190AR",
     "hex": "e03155",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "DM|6673|2026-11-30": {
+    "tipo": "B38M",
+    "matricula": "HI1140",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "0c43b7",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|882|2026-11-30": {
+    "tipo": "B738",
+    "matricula": "HP-1834CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c2095",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1708|2026-11-30": {
+    "tipo": "E190",
+    "matricula": "LV-CPK",
+    "modelo": "Embraer E190AR",
+    "hex": "e0340b",
     "match_exacto": true,
     "source": "api"
   },
@@ -6541,11 +6557,43 @@
     "match_exacto": true,
     "source": "api"
   },
-  "DM|6673|2026-11-30": {
+  "AR|1706|2026-11-30": {
     "tipo": "B38M",
-    "matricula": "HI1140",
+    "matricula": "LV-HKV",
     "modelo": "Boeing 737 MAX 8",
-    "hex": "0c43b7",
+    "hex": "e082d6",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1706|2026-12-02": {
+    "tipo": "E190",
+    "matricula": "LV-CIF",
+    "modelo": "Embraer E190AR",
+    "hex": "e03246",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1707|2026-11-30": {
+    "tipo": "B38M",
+    "matricula": "LV-HKV",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "e082d6",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|836|2026-12-01": {
+    "tipo": "B738",
+    "matricula": "HP-1834CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c2095",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|897|2026-12-02": {
+    "tipo": "B738",
+    "matricula": "",
+    "modelo": "",
+    "hex": "",
     "match_exacto": true,
     "source": "api"
   }
