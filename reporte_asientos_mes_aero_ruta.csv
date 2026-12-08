@@ -1,12 +1,12 @@
 ﻿mes,aerolinea_codigo,aerolinea_nombre,ruta,vuelos,asientos_totales,modelos,tipos
-2026-12,AR,Aerolíneas Argentinas,AEP → ROS,22,2408,"Embraer E190AR,Boeing 737-8SH,Boeing 737-800,Boeing 737-887,Boeing 737 MAX 8","E190,B738,B38M"
-2026-12,CM,Copa Airlines,PTY → ROS,12,1920,"Boeing 737-8V3,Boeing 737-800,Boeing 737-86N",B738
+2026-12,AR,Aerolíneas Argentinas,AEP → ROS,25,2770,"Embraer E190AR,Boeing 737-8SH,Boeing 737-800,Boeing 737-887,Boeing 737 MAX 8","E190,B738,B38M"
+2026-12,CM,Copa Airlines,PTY → ROS,14,2240,"Boeing 737-8V3,Boeing 737-800,Boeing 737-86N",B738
 2026-12,2W,World2Fly,MAD → ROS,3,1296,Airbus A350-941,A359
+2026-12,DM,Arajet,PUJ → ROS,5,925,Boeing 737 MAX 8,B38M
 2026-12,LA,LATAM Airlines,GRU → ROS,5,916,"Airbus A320-214,Airbus A321neo,Airbus A320neo","A320,A21N,A20N"
-2026-12,DM,Arajet,PUJ → ROS,4,740,Boeing 737 MAX 8,B38M
-2026-12,LA,LATAM Airlines,LIM → ROS,3,492,"Airbus A319-132,Airbus A320-214,Airbus A320neo","A319,A320,A20N"
+2026-12,LA,LATAM Airlines,LIM → ROS,4,636,"Airbus A319-132,Airbus A320-214,Airbus A320neo","A319,A320,A20N"
+2026-12,G3,GOL Linhas Aéreas,GIG → ROS,3,462,Boeing 737-800,"B737,B738"
 2026-12,AR,Aerolíneas Argentinas,EZE → ROS,3,362,"Embraer E190AR,Boeing 737-800","E190,B738"
-2026-12,G3,GOL Linhas Aéreas,GIG → ROS,2,276,Boeing 737-800,B737
 2026-12,AR,Aerolíneas Argentinas,SLA → ROS,1,170,Boeing 737 MAX 8,B38M
 2026-11,AR,Aerolíneas Argentinas,AEP → ROS,79,7954,"Embraer E190AR,Boeing 737-800,Boeing 737-8BK,Boeing 737 MAX 8","E190,B738,B38M"
 2026-11,CM,Copa Airlines,PTY → ROS,49,7840,"Boeing 737-8V3,Boeing 737-86N,Boeing 737-800",B738
