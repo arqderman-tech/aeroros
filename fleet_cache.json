@@ -144,5 +144,8 @@
   "G3|9570|Departure": "B38M",
   "AR|1953|Arrival": "B738",
   "AR|1953|Departure": "B738",
-  "O4|641|Departure": "B737"
+  "O4|641|Departure": "B737",
+  "O4|640|Arrival": "B738",
+  "AR|1072|Arrival": "E190",
+  "AR|1973|Departure": "E190"
 }
