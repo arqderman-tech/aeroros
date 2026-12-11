@@ -147,5 +147,10 @@
   "O4|641|Departure": "B737",
   "O4|640|Arrival": "B738",
   "AR|1072|Arrival": "E190",
-  "AR|1973|Departure": "E190"
+  "AR|1973|Departure": "E190",
+  "O4|650|Arrival": "B738",
+  "O4|651|Departure": "B738",
+  "O4|660 (FERRY)|Arrival": "B737",
+  "O4|661|Departure": "B737",
+  "AR|1075|Departure": "E190"
 }
