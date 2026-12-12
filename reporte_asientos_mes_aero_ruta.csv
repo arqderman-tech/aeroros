@@ -1,14 +1,14 @@
 ﻿mes,aerolinea_codigo,aerolinea_nombre,ruta,vuelos,asientos_totales,modelos,tipos
-2026-12,AR,Aerolíneas Argentinas,AEP → ROS,35,3952,"Embraer E190AR,Boeing 737-8SH,Boeing 737-800,Boeing 737-887,Boeing 737 MAX 8,Boeing 737-8BK,Boeing 737-8HX","E190,B738,B38M"
-2026-12,CM,Copa Airlines,PTY → ROS,21,3360,"Boeing 737-8V3,Boeing 737-800,Boeing 737-86N",B738
+2026-12,AR,Aerolíneas Argentinas,AEP → ROS,37,4218,"Embraer E190AR,Boeing 737-8SH,Boeing 737-800,Boeing 737-887,Boeing 737 MAX 8,Boeing 737-8BK,Boeing 737-8HX","E190,B738,B38M"
+2026-12,CM,Copa Airlines,PTY → ROS,22,3520,"Boeing 737-8V3,Boeing 737-800,Boeing 737-86N",B738
 2026-12,2W,World2Fly,MAD → ROS,4,1728,Airbus A350-941,A359
+2026-12,LA,LATAM Airlines,GRU → ROS,8,1438,"Airbus A320-214,Airbus A321neo,Airbus A320neo,Airbus A320-232","A320,A21N,A20N"
 2026-12,DM,Arajet,PUJ → ROS,7,1295,Boeing 737 MAX 8,B38M
-2026-12,LA,LATAM Airlines,GRU → ROS,7,1264,"Airbus A320-214,Airbus A321neo,Airbus A320neo,Airbus A320-232","A320,A21N,A20N"
-2026-12,LA,LATAM Airlines,LIM → ROS,5,810,"Airbus A319-132,Airbus A320-214,Airbus A320neo,Airbus A320-233","A319,A320,A20N"
+2026-12,LA,LATAM Airlines,LIM → ROS,6,984,"Airbus A319-132,Airbus A320-214,Airbus A320neo,Airbus A320-233","A319,A320,A20N"
 2026-12,G3,GOL Linhas Aéreas,GIG → ROS,4,648,"Boeing 737-800,Boeing 737 MAX 8","B737,B38M,B738"
-2026-12,AR,Aerolíneas Argentinas,EZE → ROS,3,362,"Embraer E190AR,Boeing 737-800","E190,B738"
+2026-12,AR,Aerolíneas Argentinas,EZE → ROS,4,458,"Embraer E190AR,Boeing 737-800","E190,B738"
 2026-12,O4,Andes Líneas Aéreas,BRC → ROS,2,335,"Boeing 737-8GJ,Boeing 737-700","B738,B737"
-2026-12,O4,Andes Líneas Aéreas,EZE → ROS,2,335,"Boeing 737-8GJ,Boeing 737-700","B738,B737"
+2026-12,O4,Andes Líneas Aéreas,EZE → ROS,1,186,Boeing 737-8GJ,B738
 2026-12,DM,Arajet,EZE → ROS,1,185,Boeing 737 MAX 8,B38M
 2026-12,AR,Aerolíneas Argentinas,SLA → ROS,1,170,Boeing 737 MAX 8,B38M
 2026-11,AR,Aerolíneas Argentinas,AEP → ROS,79,7954,"Embraer E190AR,Boeing 737-800,Boeing 737-8BK,Boeing 737 MAX 8","E190,B738,B38M"

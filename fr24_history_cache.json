@@ -7357,27 +7357,11 @@
     "match_exacto": true,
     "source": "api"
   },
-  "AR|1708|2026-12-11": {
-    "tipo": "E190",
-    "matricula": "LV-CIG",
-    "modelo": "Embraer E190AR",
-    "hex": "e03247",
-    "match_exacto": true,
-    "source": "api"
-  },
   "AR|1709|2026-12-10": {
     "tipo": "B738",
     "matricula": "LV-FWS",
     "modelo": "Boeing 737-8LP",
     "hex": "e065d3",
-    "match_exacto": true,
-    "source": "api"
-  },
-  "AR|1709|2026-12-11": {
-    "tipo": "E190",
-    "matricula": "LV-CIG",
-    "modelo": "Embraer E190AR",
-    "hex": "e03247",
     "match_exacto": true,
     "source": "api"
   },
@@ -7437,51 +7421,11 @@
     "match_exacto": true,
     "source": "api"
   },
-  "CM|899|2026-12-11": {
-    "tipo": "B738",
-    "matricula": "",
-    "modelo": "",
-    "hex": "",
-    "match_exacto": true,
-    "source": "api"
-  },
-  "CM|899|2026-12-12": {
-    "tipo": "B738",
-    "matricula": "",
-    "modelo": "",
-    "hex": "",
-    "match_exacto": true,
-    "source": "api"
-  },
-  "CM|899|2026-12-13": {
-    "tipo": "B738",
-    "matricula": "",
-    "modelo": "",
-    "hex": "",
-    "match_exacto": false,
-    "source": "api"
-  },
   "DM|6677|2026-12-11": {
     "tipo": "B38M",
     "matricula": "HI1134",
     "modelo": "Boeing 737 MAX 8",
     "hex": "0c43b1",
-    "match_exacto": true,
-    "source": "api"
-  },
-  "CM|897|2026-12-11": {
-    "tipo": "B738",
-    "matricula": "HP-1848CMP",
-    "modelo": "Boeing 737-8V3",
-    "hex": "0c20ba",
-    "match_exacto": true,
-    "source": "api"
-  },
-  "CM|897|2026-12-12": {
-    "tipo": "B738",
-    "matricula": "",
-    "modelo": "",
-    "hex": "",
     "match_exacto": true,
     "source": "api"
   },
@@ -7525,19 +7469,171 @@
     "match_exacto": true,
     "source": "api"
   },
-  "O4|661|2026-12-12": {
-    "tipo": "B737",
+  "CM|882|2026-12-11": {
+    "tipo": "B738",
+    "matricula": "HP-1850CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c20bc",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|899|2026-12-11": {
+    "tipo": "B38M",
+    "matricula": "HP-9803CMP",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "0c21a5",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|899|2026-12-12": {
+    "tipo": "B738",
     "matricula": "",
     "modelo": "",
     "hex": "",
     "match_exacto": true,
     "source": "api"
   },
-  "O4|660 (FERRY)|2026-12-12": {
-    "tipo": "B737",
+  "CM|899|2026-12-13": {
+    "tipo": "B738",
     "matricula": "",
     "modelo": "",
     "hex": "",
+    "match_exacto": false,
+    "source": "api"
+  },
+  "CM|897|2026-12-11": {
+    "tipo": "B738",
+    "matricula": "HP-1848CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c20ba",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|897|2026-12-12": {
+    "tipo": "B38M",
+    "matricula": "HP-9803CMP",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "0c21a5",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|897|2026-12-13": {
+    "tipo": "B738",
+    "matricula": "",
+    "modelo": "",
+    "hex": "",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1708|2026-12-11": {
+    "tipo": "E190",
+    "matricula": "LV-CIG",
+    "modelo": "Embraer E190AR",
+    "hex": "e03247",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1708|2026-12-12": {
+    "tipo": "E190",
+    "matricula": "LV-CET",
+    "modelo": "Embraer E190AR",
+    "hex": "e03154",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1709|2026-12-11": {
+    "tipo": "E190",
+    "matricula": "LV-CIG",
+    "modelo": "Embraer E190AR",
+    "hex": "e03247",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1709|2026-12-12": {
+    "tipo": "E190",
+    "matricula": "LV-CET",
+    "modelo": "Embraer E190AR",
+    "hex": "e03154",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1712|2026-12-11": {
+    "tipo": "E190",
+    "matricula": "LV-CHS",
+    "modelo": "Embraer E190AR",
+    "hex": "e03213",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1713|2026-12-11": {
+    "tipo": "E190",
+    "matricula": "LV-CHS",
+    "modelo": "Embraer E190AR",
+    "hex": "e03213",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|836|2026-12-12": {
+    "tipo": "B738",
+    "matricula": "HP-1850CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c20bc",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|8170|2026-12-12": {
+    "tipo": "A320",
+    "matricula": "PR-MBF",
+    "modelo": "Airbus A320-232",
+    "hex": "e47ffe",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|8170|2026-12-13": {
+    "tipo": "A20N",
+    "matricula": "PS-LHC",
+    "modelo": "Airbus A320-271N",
+    "hex": "e49fc2",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|8171|2026-12-12": {
+    "tipo": "A320",
+    "matricula": "PR-MBF",
+    "modelo": "Airbus A320-232",
+    "hex": "e47ffe",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|8171|2026-12-13": {
+    "tipo": "A20N",
+    "matricula": "PS-LHC",
+    "modelo": "Airbus A320-271N",
+    "hex": "e49fc2",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1706|2026-12-12": {
+    "tipo": "B38M",
+    "matricula": "LV-KKD",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "e0b2c4",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|2432|2026-12-13": {
+    "tipo": "A20N",
+    "matricula": "CC-BHC",
+    "modelo": "Airbus A320-271N",
+    "hex": "e8045e",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|2433|2026-12-13": {
+    "tipo": "A20N",
+    "matricula": "CC-BHC",
+    "modelo": "Airbus A320-271N",
+    "hex": "e8045e",
     "match_exacto": true,
     "source": "api"
   }
