@@ -1,9 +1,9 @@
 ﻿aerolinea_codigo,aerolinea_nombre,vuelos,asientos_totales,rutas,meses
-AR,Aerolíneas Argentinas,329,39123,8,4
-CM,Copa Airlines,206,33350,2,4
-LA,LATAM Airlines,137,23502,2,4
-DM,Arajet,85,15725,2,4
+AR,Aerolíneas Argentinas,333,39507,8,4
+CM,Copa Airlines,207,33516,2,4
+LA,LATAM Airlines,138,23722,2,4
+DM,Arajet,86,15910,2,4
 G3,GOL Linhas Aéreas,65,11898,2,4
-2W,World2Fly,21,9072,1,3
-O4,Andes Líneas Aéreas,9,1489,3,3
+2W,World2Fly,22,9504,1,3
+O4,Andes Líneas Aéreas,9,1526,3,3
 ZP,Paranair,1,50,1,1
