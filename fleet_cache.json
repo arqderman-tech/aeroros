@@ -160,5 +160,9 @@
   "O4|610|Arrival": "B738",
   "AR|1055|Departure": "B738",
   "AR|1054|Arrival": "E190",
-  "O4|653|Arrival": "B737"
+  "O4|653|Arrival": "B737",
+  "AR|1965|Departure": "B738",
+  "O4|654|Departure": "B737",
+  "LA|8024|Arrival": "A320",
+  "LA|8025|Departure": "A21N"
 }
