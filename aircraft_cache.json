@@ -10,14 +10,14 @@
     "ultima_vez": "2026-12-16T19:31-03:00"
   },
   "CM|836|Departure": {
-    "matricula": "HP-1729CMP",
+    "matricula": "HP-1539CMP",
     "modelo_avion": "Boeing 737-8V3",
     "fabricante": "Boeing",
     "icao_type_code": "B738",
-    "icao24_hex": "0c206b",
+    "icao24_hex": "0c204c",
     "operador": "",
     "confianza": "historico",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "CM|899|Arrival": {
     "matricula": "HP-9809CMP",
@@ -40,44 +40,44 @@
     "ultima_vez": "2026-10-25T05:11-03:00"
   },
   "LA|2432|Arrival": {
-    "matricula": "CC-CYI",
-    "modelo_avion": "Airbus A319-132",
-    "fabricante": "AIRBUS",
-    "icao_type_code": "A319",
-    "icao24_hex": "e80407",
+    "matricula": "CC-BFO",
+    "modelo_avion": "Airbus A320-214",
+    "fabricante": "Airbus",
+    "icao_type_code": "A320",
+    "icao24_hex": "e80272",
     "operador": "LATAM Airlines",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "AR|1708|Arrival": {
-    "matricula": "LV-FPS",
+    "matricula": "LV-CIH",
     "modelo_avion": "Embraer E190AR",
     "fabricante": "Embraer",
     "icao_type_code": "E190",
-    "icao24_hex": "e06413",
+    "icao24_hex": "e03248",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T06:14-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "LA|2433|Departure": {
-    "matricula": "CC-CYI",
-    "modelo_avion": "Airbus A319-132",
-    "fabricante": "AIRBUS",
-    "icao_type_code": "A319",
-    "icao24_hex": "e80407",
+    "matricula": "CC-BFO",
+    "modelo_avion": "Airbus A320-214",
+    "fabricante": "Airbus",
+    "icao_type_code": "A320",
+    "icao24_hex": "e80272",
     "operador": "LATAM Airlines",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "AR|1709|Departure": {
-    "matricula": "LV-CKZ",
+    "matricula": "LV-CIH",
     "modelo_avion": "Embraer E190AR",
     "fabricante": "Embraer",
     "icao_type_code": "E190",
-    "icao24_hex": "e032da",
+    "icao24_hex": "e03248",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "AR|1509|Arrival": {
     "matricula": "LV-FWS",
@@ -100,24 +100,24 @@
     "ultima_vez": "2026-11-28T08:26-03:00"
   },
   "AR|1706|Arrival": {
-    "matricula": "LV-CMA",
+    "matricula": "LV-CDY",
     "modelo_avion": "Embraer E190AR",
     "fabricante": "Embraer",
     "icao_type_code": "E190",
-    "icao24_hex": "e03341",
+    "icao24_hex": "e03119",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "AR|1707|Departure": {
-    "matricula": "LV-CMA",
+    "matricula": "LV-CDY",
     "modelo_avion": "Embraer E190AR",
     "fabricante": "Embraer",
     "icao_type_code": "E190",
-    "icao24_hex": "e03341",
+    "icao24_hex": "e03119",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "G3|7722|Arrival": {
     "matricula": "PR-XMU",
@@ -130,14 +130,14 @@
     "ultima_vez": "2026-12-08T22:12-03:00"
   },
   "G3|7723|Departure": {
-    "matricula": "PS-GPI",
-    "modelo_avion": "Boeing 737-800",
+    "matricula": "PR-GGQ",
+    "modelo_avion": "Boeing 737-8EH",
     "fabricante": "Boeing",
     "icao_type_code": "B738",
-    "icao24_hex": "e4988f",
+    "icao24_hex": "e48395",
     "operador": "",
     "confianza": "historico",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "DM|6676|Arrival": {
     "matricula": "HI1098",
@@ -310,24 +310,24 @@
     "ultima_vez": "2026-09-20T15:02-03:00"
   },
   "AR|1712|Arrival": {
-    "matricula": "LV-FWS",
-    "modelo_avion": "Boeing 737-8LP",
-    "fabricante": "Boeing",
-    "icao_type_code": "B738",
-    "icao24_hex": "e065d3",
+    "matricula": "LV-CHQ",
+    "modelo_avion": "Embraer E190AR",
+    "fabricante": "Embraer",
+    "icao_type_code": "E190",
+    "icao24_hex": "e03211",
     "operador": "",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "AR|1713|Departure": {
-    "matricula": "LV-FWS",
-    "modelo_avion": "Boeing 737-8LP",
-    "fabricante": "Boeing",
-    "icao_type_code": "B738",
-    "icao24_hex": "e065d3",
+    "matricula": "LV-CHQ",
+    "modelo_avion": "Embraer E190AR",
+    "fabricante": "Embraer",
+    "icao_type_code": "E190",
+    "icao24_hex": "e03211",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "AR|1979|Arrival": {
     "matricula": "LV-CDY",
@@ -1397,17 +1397,17 @@
     "icao24_hex": "",
     "operador": "",
     "confianza": "cache_modelo",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "O4|653|Arrival": {
-    "matricula": "",
-    "modelo_avion": "Boeing 737-700",
+    "matricula": "LV-HKS",
+    "modelo_avion": "Boeing 737-8AS",
     "fabricante": "Boeing",
-    "icao_type_code": "B737",
-    "icao24_hex": "",
+    "icao_type_code": "B738",
+    "icao24_hex": "e082d3",
     "operador": "",
     "confianza": "historico",
-    "ultima_vez": "2026-12-17T06:21-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "O4|654|Departure": {
     "matricula": "",
@@ -1417,7 +1417,7 @@
     "icao24_hex": "",
     "operador": "",
     "confianza": "cache_modelo",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "LA|8024|Arrival": {
     "matricula": "PR-MHM",
@@ -1430,14 +1430,14 @@
     "ultima_vez": "2026-12-18T16:33-03:00"
   },
   "LA|8025|Departure": {
-    "matricula": "PR-MYP",
+    "matricula": "PR-TYJ",
     "modelo_avion": "Airbus A320-214",
     "fabricante": "Airbus",
     "icao_type_code": "A320",
-    "icao24_hex": "e48b65",
-    "operador": "LATAM Airlines",
+    "icao24_hex": "e48fc2",
+    "operador": "Latam Brasil",
     "confianza": "real",
-    "ultima_vez": "2026-12-18T16:33-03:00"
+    "ultima_vez": "2026-12-19T05:57-03:00"
   },
   "O4|663|Arrival": {
     "matricula": "",
@@ -1448,5 +1448,35 @@
     "operador": "",
     "confianza": "historico",
     "ultima_vez": "2026-12-18T06:14-03:00"
+  },
+  "O4|664 FERRY|Departure": {
+    "matricula": "",
+    "modelo_avion": "Boeing 737-700",
+    "fabricante": "Boeing",
+    "icao_type_code": "B737",
+    "icao24_hex": "",
+    "operador": "",
+    "confianza": "suposicion",
+    "ultima_vez": "2026-12-19T05:57-03:00"
+  },
+  "O4|679|Arrival": {
+    "matricula": "",
+    "modelo_avion": "Boeing 737-700",
+    "fabricante": "Boeing",
+    "icao_type_code": "B737",
+    "icao24_hex": "",
+    "operador": "",
+    "confianza": "suposicion",
+    "ultima_vez": "2026-12-19T05:57-03:00"
+  },
+  "O4|679 FERRY|Departure": {
+    "matricula": "",
+    "modelo_avion": "Boeing 737-700",
+    "fabricante": "Boeing",
+    "icao_type_code": "B737",
+    "icao24_hex": "",
+    "operador": "",
+    "confianza": "suposicion",
+    "ultima_vez": "2026-12-19T05:57-03:00"
   }
 }
