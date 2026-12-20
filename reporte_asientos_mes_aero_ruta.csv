@@ -1,12 +1,12 @@
 ﻿mes,aerolinea_codigo,aerolinea_nombre,ruta,vuelos,asientos_totales,modelos,tipos
 2026-12,AR,Aerolíneas Argentinas,AEP → ROS,62,7432,"Embraer E190AR,Boeing 737-8SH,Boeing 737-800,Boeing 737-887,Boeing 737 MAX 8,Boeing 737-8BK,Boeing 737-8HX,Boeing 737-8LP","E190,B738,B38M"
-2026-12,CM,Copa Airlines,PTY → ROS,34,5452,"Boeing 737-8V3,Boeing 737-800,Boeing 737-86N,Boeing 737 MAX 8","B738,B38M"
+2026-12,CM,Copa Airlines,PTY → ROS,35,5606,"Boeing 737-8V3,Boeing 737-800,Boeing 737-86N,Boeing 737 MAX 8","B738,B38M"
 2026-12,LA,LATAM Airlines,GRU → ROS,15,2748,"Airbus A320-214,Airbus A321neo,Airbus A320neo,Airbus A320-232,Airbus A320","A320,A21N,A20N"
 2026-12,2W,World2Fly,MAD → ROS,6,2592,Airbus A350-941,A359
 2026-12,DM,Arajet,PUJ → ROS,12,2220,Boeing 737 MAX 8,B38M
 2026-12,LA,LATAM Airlines,LIM → ROS,10,1650,"Airbus A319-132,Airbus A320-214,Airbus A320neo,Airbus A320-233,Airbus A320-232","A319,A320,A20N"
-2026-12,G3,GOL Linhas Aéreas,GIG → ROS,7,1206,"Boeing 737-800,Boeing 737 MAX 8","B737,B38M,B738"
-2026-12,O4,Andes Líneas Aéreas,BRC → ROS,5,856,"Boeing 737-8GJ,Boeing 737-800,Boeing 737-700","B738,B737"
+2026-12,G3,GOL Linhas Aéreas,GIG → ROS,8,1392,"Boeing 737-800,Boeing 737 MAX 8","B737,B38M,B738"
+2026-12,O4,Andes Líneas Aéreas,BRC → ROS,5,930,"Boeing 737-8GJ,Boeing 737-800",B738
 2026-12,AR,Aerolíneas Argentinas,EZE → ROS,5,554,"Embraer E190AR,Boeing 737-800","E190,B738"
 2026-12,O4,Andes Líneas Aéreas,EZE → ROS,2,372,"Boeing 737-8GJ,Boeing 737-8AS",B738
 2026-12,DM,Arajet,EZE → ROS,1,185,Boeing 737 MAX 8,B38M
