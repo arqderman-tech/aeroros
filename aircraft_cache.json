@@ -10,14 +10,14 @@
     "ultima_vez": "2026-12-24T17:30-03:00"
   },
   "CM|836|Departure": {
-    "matricula": "HP-1853CMP",
+    "matricula": "HP-1836CMP",
     "modelo_avion": "Boeing 737-8V3",
     "fabricante": "Boeing",
     "icao_type_code": "B738",
-    "icao24_hex": "0c20c9",
+    "icao24_hex": "0c20a4",
     "operador": "",
     "confianza": "historico",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "CM|899|Arrival": {
     "matricula": "HP-9809CMP",
@@ -47,7 +47,7 @@
     "icao24_hex": "e8024e",
     "operador": "LATAM Airlines",
     "confianza": "real",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "AR|1708|Arrival": {
     "matricula": "LV-HKW",
@@ -57,7 +57,7 @@
     "icao24_hex": "e082d7",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "LA|2433|Departure": {
     "matricula": "CC-COU",
@@ -67,7 +67,7 @@
     "icao24_hex": "e8024e",
     "operador": "LATAM Airlines",
     "confianza": "real",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "AR|1709|Departure": {
     "matricula": "LV-HKW",
@@ -77,7 +77,7 @@
     "icao24_hex": "e082d7",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "AR|1509|Arrival": {
     "matricula": "LV-FWS",
@@ -180,14 +180,14 @@
     "ultima_vez": "2026-12-05T08:34-03:00"
   },
   "AR|1715|Departure": {
-    "matricula": "LV-CPI",
+    "matricula": "LV-CEU",
     "modelo_avion": "Embraer E190AR",
     "fabricante": "Embraer",
     "icao_type_code": "E190",
-    "icao24_hex": "e03409",
+    "icao24_hex": "e03155",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "LA|8171|Departure": {
     "matricula": "PR-TYS",
@@ -310,24 +310,24 @@
     "ultima_vez": "2026-09-20T15:02-03:00"
   },
   "AR|1712|Arrival": {
-    "matricula": "LV-CIE",
-    "modelo_avion": "Embraer E190AR",
-    "fabricante": "Embraer",
-    "icao_type_code": "E190",
-    "icao24_hex": "e03245",
+    "matricula": "LV-GVA",
+    "modelo_avion": "Boeing 737-887",
+    "fabricante": "Boeing",
+    "icao_type_code": "B738",
+    "icao24_hex": "e07581",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "AR|1713|Departure": {
-    "matricula": "LV-CIE",
-    "modelo_avion": "Embraer E190AR",
-    "fabricante": "Embraer",
-    "icao_type_code": "E190",
-    "icao24_hex": "e03245",
+    "matricula": "LV-GVA",
+    "modelo_avion": "Boeing 737-887",
+    "fabricante": "Boeing",
+    "icao_type_code": "B738",
+    "icao24_hex": "e07581",
     "operador": "Aerolineas Argentinas",
     "confianza": "real",
-    "ultima_vez": "2026-12-25T06:57-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "AR|1979|Arrival": {
     "matricula": "LV-CDY",
@@ -1420,24 +1420,24 @@
     "ultima_vez": "2026-12-19T16:01-03:00"
   },
   "LA|8024|Arrival": {
-    "matricula": "PR-TYO",
+    "matricula": "PR-TYI",
     "modelo_avion": "Airbus A320-214",
     "fabricante": "AIRBUS",
     "icao_type_code": "A320",
-    "icao24_hex": "e490f1",
+    "icao24_hex": "e48fc1",
     "operador": "LATAM Airlines",
     "confianza": "real",
-    "ultima_vez": "2026-12-20T16:07-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "LA|8025|Departure": {
-    "matricula": "PR-TYO",
+    "matricula": "PR-TYF",
     "modelo_avion": "Airbus A320-214",
-    "fabricante": "AIRBUS",
+    "fabricante": "Airbus",
     "icao_type_code": "A320",
-    "icao24_hex": "e490f1",
+    "icao24_hex": "e48ec6",
     "operador": "Latam Brasil",
     "confianza": "real",
-    "ultima_vez": "2026-12-20T16:07-03:00"
+    "ultima_vez": "2026-12-25T17:26-03:00"
   },
   "O4|663|Arrival": {
     "matricula": "LV-KFW",
