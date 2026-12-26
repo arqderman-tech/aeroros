@@ -168,5 +168,7 @@
   "O4|663|Arrival": "B737",
   "O4|664 FERRY|Departure": "B737",
   "O4|679|Arrival": "B737",
-  "O4|679 FERRY|Departure": "B737"
+  "O4|679 FERRY|Departure": "B737",
+  "AR|1330|Arrival": "B38M",
+  "AR|1352|Departure": "B38M"
 }
