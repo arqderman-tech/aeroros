@@ -1,12 +1,13 @@
 ﻿mes,aerolinea_codigo,aerolinea_nombre,ruta,vuelos,asientos_totales,modelos,tipos
-2027-01,LA,LATAM Airlines,GRU → ROS,3,522,"Airbus A320-214,Airbus A320neo","A320,A20N"
-2027-01,CM,Copa Airlines,PTY → ROS,3,480,Boeing 737-8V3,B738
-2027-01,AR,Aerolíneas Argentinas,EZE → ROS,3,477,"Boeing 737-7BD,Boeing 737 MAX 8,Boeing 737-887","B737,B38M,B738"
+2027-01,CM,Copa Airlines,PTY → ROS,5,800,Boeing 737-8V3,B738
+2027-01,LA,LATAM Airlines,GRU → ROS,4,696,"Airbus A320-214,Airbus A320neo","A320,A20N"
+2027-01,LA,LATAM Airlines,LIM → ROS,3,492,"Airbus A320-214,Airbus A319-132","A320,A319"
+2027-01,AR,Aerolíneas Argentinas,EZE → ROS,3,477,"Boeing 737-7BD,Boeing 737-800,Boeing 737-887","B737,B738"
+2027-01,DM,Arajet,PUJ → ROS,2,370,Boeing 737 MAX 8,B38M
 2027-01,AR,Aerolíneas Argentinas,AEP → ROS,3,362,"Embraer E190AR,Boeing 737-8SH","E190,B738"
-2027-01,LA,LATAM Airlines,LIM → ROS,2,318,"Airbus A320-214,Airbus A319-132","A320,A319"
 2027-01,G3,GOL Linhas Aéreas,GIG → ROS,1,186,Boeing 737-800,B738
-2027-01,DM,Arajet,PUJ → ROS,1,185,Boeing 737 MAX 8,B38M
 2027-01,LA,LATAM Airlines,MCZ → ROS,1,174,Airbus A320neo,A20N
+2027-01,LA,LATAM Airlines,NAT → ROS,1,174,Airbus A320neo,A20N
 2026-12,AR,Aerolíneas Argentinas,AEP → ROS,91,10775,"Embraer E190AR,Boeing 737-8SH,Boeing 737-800,Boeing 737-887,Boeing 737 MAX 8,Boeing 737-8BK,Boeing 737-8HX,Boeing 737-8LP,Boeing 737-700","E190,B738,B38M,B737"
 2026-12,CM,Copa Airlines,PTY → ROS,52,8326,"Boeing 737-8V3,Boeing 737-800,Boeing 737-86N,Boeing 737 MAX 8","B738,B38M"
 2026-12,LA,LATAM Airlines,GRU → ROS,24,4360,"Airbus A320-214,Airbus A321neo,Airbus A320neo,Airbus A320-232,Airbus A320,Airbus A321-211","A320,A21N,A20N,A321"
