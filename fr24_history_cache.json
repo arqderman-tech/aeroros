@@ -9389,27 +9389,11 @@
     "match_exacto": true,
     "source": "api"
   },
-  "CM|836|2026-12-31": {
-    "tipo": "B738",
-    "matricula": "HP-1724CMP",
-    "modelo": "Boeing 737-8V3",
-    "hex": "0c2064",
-    "match_exacto": true,
-    "source": "api"
-  },
   "G3|7723|2026-12-30": {
     "tipo": "B38M",
     "matricula": "PR-XMW",
     "modelo": "Boeing 737 MAX 8",
     "hex": "e49523",
-    "match_exacto": true,
-    "source": "api"
-  },
-  "G3|7723|2026-12-31": {
-    "tipo": "B38M",
-    "matricula": "PS-GPH",
-    "modelo": "Boeing 737 MAX 8",
-    "hex": "e49890",
     "match_exacto": true,
     "source": "api"
   },
@@ -9453,27 +9437,11 @@
     "match_exacto": true,
     "source": "api"
   },
-  "LA|8170|2026-12-31": {
-    "tipo": "A321",
-    "matricula": "PT-MXN",
-    "modelo": "Airbus A321-231",
-    "hex": "e48fcf",
-    "match_exacto": true,
-    "source": "api"
-  },
   "LA|8171|2026-12-30": {
     "tipo": "A20N",
     "matricula": "PS-LHG",
     "modelo": "Airbus A320-271N",
     "hex": "e4a243",
-    "match_exacto": true,
-    "source": "api"
-  },
-  "LA|8171|2026-12-31": {
-    "tipo": "A321",
-    "matricula": "PT-MXN",
-    "modelo": "Airbus A321-231",
-    "hex": "e48fcf",
     "match_exacto": true,
     "source": "api"
   },
@@ -9485,12 +9453,52 @@
     "match_exacto": true,
     "source": "api"
   },
+  "LA|9544|2027-01-02": {
+    "tipo": "A20N",
+    "matricula": "",
+    "modelo": "Airbus A320-271N",
+    "hex": "",
+    "match_exacto": false,
+    "source": "api"
+  },
+  "LA|9521|2027-01-02": {
+    "tipo": "A20N",
+    "matricula": "PR-XBS",
+    "modelo": "Airbus A320-271N",
+    "hex": "e49ed4",
+    "match_exacto": true,
+    "source": "api"
+  },
   "G3|7722|2027-01-02": {
     "tipo": "B738",
     "matricula": "",
     "modelo": "",
     "hex": "",
     "match_exacto": false,
+    "source": "api"
+  },
+  "CM|836|2026-12-31": {
+    "tipo": "B738",
+    "matricula": "HP-1724CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c2064",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "CM|836|2027-01-01": {
+    "tipo": "B738",
+    "matricula": "HP-1825CMP",
+    "modelo": "Boeing 737-8V3",
+    "hex": "0c2081",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "G3|7723|2026-12-31": {
+    "tipo": "B38M",
+    "matricula": "PS-GPH",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "e49890",
+    "match_exacto": true,
     "source": "api"
   },
   "CM|897|2026-12-31": {
@@ -9509,27 +9517,83 @@
     "match_exacto": true,
     "source": "api"
   },
-  "LA|9544|2027-01-02": {
-    "tipo": "A20N",
-    "matricula": "",
-    "modelo": "Airbus A320-271N",
-    "hex": "",
-    "match_exacto": false,
-    "source": "api"
-  },
-  "G3|7723|2027-01-02": {
+  "AR|1708|2026-12-31": {
     "tipo": "B738",
-    "matricula": "",
-    "modelo": "",
-    "hex": "",
+    "matricula": "LV-FVO",
+    "modelo": "Boeing 737-8SH",
+    "hex": "e0658f",
     "match_exacto": true,
     "source": "api"
   },
-  "LA|9521|2027-01-02": {
+  "AR|1708|2027-01-01": {
+    "tipo": "B737",
+    "matricula": "LV-GOO",
+    "modelo": "Boeing 737-7BD",
+    "hex": "e073cf",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1709|2026-12-31": {
+    "tipo": "B738",
+    "matricula": "LV-FVO",
+    "modelo": "Boeing 737-8SH",
+    "hex": "e0658f",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|8170|2026-12-31": {
+    "tipo": "A321",
+    "matricula": "PT-MXN",
+    "modelo": "Airbus A321-231",
+    "hex": "e48fcf",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|8171|2026-12-31": {
+    "tipo": "A321",
+    "matricula": "PT-MXN",
+    "modelo": "Airbus A321-231",
+    "hex": "e48fcf",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "DM|6677|2027-01-01": {
+    "tipo": "B38M",
+    "matricula": "HI1133",
+    "modelo": "Boeing 737 MAX 8",
+    "hex": "0c43b0",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|2432|2027-01-01": {
+    "tipo": "A320",
+    "matricula": "CC-BJD",
+    "modelo": "Airbus A320-214",
+    "hex": "e8027c",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "LA|8024|2027-01-02": {
     "tipo": "A20N",
-    "matricula": "PR-XBS",
+    "matricula": "PS-LHG",
     "modelo": "Airbus A320-271N",
-    "hex": "e49ed4",
+    "hex": "e4a243",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1714|2027-01-02": {
+    "tipo": "B738",
+    "matricula": "LV-GVA",
+    "modelo": "Boeing 737-887",
+    "hex": "e07581",
+    "match_exacto": true,
+    "source": "api"
+  },
+  "AR|1715|2027-01-02": {
+    "tipo": "B738",
+    "matricula": "LV-GVA",
+    "modelo": "Boeing 737-887",
+    "hex": "e07581",
     "match_exacto": true,
     "source": "api"
   }
