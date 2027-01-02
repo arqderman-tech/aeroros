@@ -177,5 +177,8 @@
   "LA|9544|Arrival": "A20N",
   "LA|9520|Departure": "A20N",
   "LA|9542|Arrival": "A20N",
-  "LA|9523|Departure": "A20N"
+  "LA|9523|Departure": "A20N",
+  "AR|1298|Departure": "B738",
+  "AR|1353|Arrival": "B738",
+  "AR|1331|Departure": "B738"
 }
